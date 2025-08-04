@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POKÉMON 2K20</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            background-color: rgba(94, 167, 231, 0.829);
+        }
+        .dragonite, .haxorus, .hydreigon, .garchomp {
+            width: 350px;
+            height: 900px;
+            border: 3px solid rgba(40, 93, 161, 0.829);
+            float: left; 
+        }
+        .dragonite img, .haxorus img, .hydreigon img, .garchomp img {
+            width: 250px;
+            height: 250px;
+            margin-left: 35px;
+
+        }
+        .dragonite.gif, .haxorus.gif, .hydreigon.gif, .garchomp.gif {
+            width: 250px;
+            height: 250px;
+            margin-left: 35px;
+
+        }
+        .que, .so, .cre, .ma {
+            background-color: aliceblue;
+            border: 2px solid rgb(255, 255, 255);
+            margin-left: 140px;
+        }
+        li {
+            list-style-type: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="caja1" style="text-align: center; margin-top: 20px; font-size: 35px; font-weight: bold; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+        POKÉMON DRAGON
+    </div>
+    <div class="caja2">
+        <ul>
+            <li class="dragonite">
+                <p style="text-align: center;margin-top: 10px; margin-bottom: 5px; font-size: 24px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);"">
+                    Dragonite
+                </p>
+                <img src="imagges/dragonite.jpg">
+                </p>
+                <p style="text-align: justify ; margin-top: 5px; margin-left: 10px; margin-right: 10px; font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+                    Dragonite es un pokémon del tipo dragon volador, tiene una personalidad muy juguetona, pero no te confies, dragonite también es un fiero pokémon pseudolegendario, esto significa que la sumatoria total de todas su estadísticas suman 600 lo cual lo hace un oponente fiero de combatir.
+                </p>
+                <img src="imagges/dragonitemove.gif">
+                <p style="text-align: justify ; margin-top: 5px; margin-left: 10px; margin-right: 10px; font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+                    Sin embargo, todos amamos a dragonite, la opción perfecta si quieres un compañero fuerte y amistoso, puedes confiar que dragonite estará ahí para cuidare la espalda con su velocidad extrema.
+                </p>
+                <!--elemento de audio-->
+                <audio id="nite" src="sounds/haxortune.mp3"></audio>
+                <!--boton que reproduce sonido-->
+                <buttom onclick="document.getElementById('nite').play()" class="so" >Reproducir</buttom>
+            </li>
+            <li class="haxorus">
+                 <p style="text-align: center;margin-top: 10px; margin-bottom: 5px; font-size: 24px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);"">
+                    Haxorus
+                </p>
+                <img src="imagges/haxorus.png">
+                </p>
+                <p style="text-align: justify ; margin-top: 5px; margin-left: 10px; margin-right: 10px; font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+                    Haxorus es un pokémon del tipo dragon puro, tiene una personalidad muy fuerte pero leal, Haxorus no es un pokémon pseudolegendario como el resto de los aquí presentes, pero esto no significa que deba ser tomado a la ligera, con el filo de sus fauces hará que tu equipo pase un mal rato.
+                </p>
+                <img src="imagges/haxorusmove.gif">
+                <p style="text-align: justify ; margin-top: 5px; margin-left: 10px; margin-right: 10px; font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+                    Sin embargo, puedes contar con que si te ganas la confianza de uno, este luchará fervientemente a tu lado hasta el cansancio, este pokémon es la encarnacion misma de la lealtad y te lo probará en el combate.
+                </p>
+                <!--elemento de audio-->
+                <audio id="hax" src="sounds/haxortune.mp3"></audio>
+                <!--boton que reproduce sonido-->
+                <buttom onclick="document.getElementById('hax').play()" class="que" >Reproducir</buttom>
+            </li>
+            <li class="hydreigon">
+                <p style="text-align: center;margin-top: 10px; margin-bottom: 5px; font-size: 24px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);"">
+                    Hydreigon
+                </p>
+                <img src="imagges/hydreigon.png">
+                </p>
+                <p style="text-align: justify ; margin-top: 5px; margin-left: 10px; margin-right: 10px; font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+                    Hydreigon es un pokémon del tipo dragon siniestro, es el más violento de la lista, debido a su personalidad siniestra, este pokémon pseudolegendario lo único que desea es acabar con todo a su paso, necesitas ser un entrenador muy fuerte y muy habíl para poder domar y entrenar a uno de estos fieros pokémon.
+                </p>
+                <img src="imagges/hydreigonmove.gif">
+                <p style="text-align: justify ; margin-top: 5px; margin-left: 10px; margin-right: 10px; font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+                    Hydreigon es la perdición encarnada para el rival, un dato curioso de este pokémon es que domino tanto la genración en la que apareció que para la siguiente crearon un tipo el cual le pegara x4 para poder detenerlo de una vez por todas.
+                </p>
+                <!--elemento de audio-->
+                <audio id="hydra" src="sounds/haxortune.mp3"></audio>
+                <!--boton que reproduce sonido-->
+                <buttom onclick="document.getElementById('hydra').play()" class="cre" >Reproducir</buttom>
+            </li>
+            <li class="garchomp">
+                 <p style="text-align: center;margin-top: 10px; margin-bottom: 5px; font-size: 24px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);"">
+                    Garchomp
+                </p>
+                <img src="imagges/garchomp.webp">
+                </p>
+                <p style="text-align: justify ; margin-top: 5px; margin-left: 10px; margin-right: 10px; font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+                    Garchomp es un pokémon del tipo dragon tierra, es un pokémon muy serio, es fuerte por naturaleza, garchomp es el pseudolegendario más completo de los aquí presentes, cuenta con la capacidad de defenderse bien ante cualquier oponente e incluso puede aprender vuelo por si la ocasión lo amerita.
+                </p>
+                <img src="imagges/garchompmove.gif">
+                <p style="text-align: justify ; margin-top: 5px; margin-left: 10px; margin-right: 10px; font-size: 15px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+                    Garchomp es el pokémon insignia de la campeona Cynthia, ambos hacen una dupla difícil de parar en cualquier ocasión, garchomp otorga defensa y ofensa a la vez, más te vale llevar rayo hielo si esperas detenerlo.
+                </p>
+                <!--elemento de audio-->
+                <audio id="gar" src="sounds/haxortune.mp3"></audio>
+                <!--boton que reproduce sonido-->
+                <buttom onclick="document.getElementById('gar').play()" class="ma" >Reproducir</buttom>
+            </li>
+        </ul>
+    </div>
+    <div class="caja1" style="text-align: center; margin-bottom: 20px; margin-top: 950px; font-size: 35px; font-weight: bold; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: rgb(8, 41, 110);">
+        ¡GRACIAS POR LEER!
+    </div>
+</body>
+</html>
